@@ -18,8 +18,7 @@ To make installation as beginner-friendly as possible, we use pycharm to simplif
 more familiar with installing software packages and setting up your environment, you should be able to find the parts
 in these instructions to install it without pycharm.
 
-### Installation
-#### Install uv on windows
+### Installation on windows
 Install uv with pipx:
 1. Open windows powershell and verify that python is installed on your computer.
 ```bash
