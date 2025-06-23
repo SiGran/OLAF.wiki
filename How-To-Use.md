@@ -5,7 +5,11 @@ There are three main scripts to run in the `olaf` directory:
 2. `main_for_blanks.py` - This script is used to average the blank data and apply it to the processed ice nucleating particle (INP) data.
 3. `main_final_combine.py` - This script combines the different treatments for the same sample into one `.csv` file in a format that is preferred for further processing by Atmopheric Radiation Measurement (ARM).
 
+We'll explain use `main` below.
+
 ### File Structure
+In order for the scripts to work, adherence to below file structure needs to be followed.
+
 OLAF/  
 ├── data/  
 ├── olaf/  
