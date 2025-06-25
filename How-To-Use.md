@@ -108,7 +108,6 @@ After running the `main.py` script, a GUI will open where you can validate the n
 It is a simple user interface where you can increase or decrease the number of frozen wells for each sample.
 
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/9db6ada7-c542-4a77-a287-00e0f33ae621" />
-<img width="483" alt="image" src="https://github.com/user-attachments/assets/9db6ada7-c542-4a77-a287-00e0f33ae621" />
 
 
 Note: the *back* button is greyed out because we're looking at _image 0_.
