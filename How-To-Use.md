@@ -62,6 +62,8 @@ The program expects the .dat file to have the following headers:
 In `main.py` change the `test_folder` variable to the name of your experiment folder in the `data` directory.
 In addition, specify all other variables in the `main.py` file, such as `site`, `start_time`, `end_time`, `filter_color`, etc.
 
+NOTE: Make sure to keep your experiment folder and `start_time` and `end_time` in the format shown below. The date in the experiment folder name needs to be the same as the date in `start_time`.
+
 ```python
 test_folder = (
     Path.cwd().parent / "data" / "Path" / "To" / "YOUR {mm.dd.yyyy} experiment FOLDER"
