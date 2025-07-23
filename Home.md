@@ -11,4 +11,3 @@ Information on functionality and how to use OLAF can be found on [this](https://
 ## Technical Documentation.
 More in-depth technical documentation can be found in the github pages [here](https://sigran.github.io/OLAF/). 
 
-In this wiki we dive deeper into 
