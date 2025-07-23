@@ -1,3 +1,14 @@
-Welcome to the OpenSource Library for Automating Freezing data acquisition from Ice Nucleation Spectrometer (OLAF DAq INS) wikipedia. Technical documentation can be found [here](https://sigran.github.io/OLAF/). 
+# OLAF Wiki Home page
+Welcome to the OpenSource Library for Automating Freezing data acquisition from Ice Nucleation Spectrometer (OLAF DAq INS) wikipedia.
+All other pages for this wiki can be found in the right toolbar, or by clicking below on the relevant links
 
-Here we'll explain installation and how to use.
+### Installation
+Instructions for installing on Windows, Mac and Linux are [here](https://github.com/SiGran/OLAF/wiki/Installation).
+
+### How to-use
+Information on functionality and how to use OLAF can be found on [this](https://github.com/SiGran/OLAF/wiki/How-To-Use) page.
+
+## Technical Documentation.
+More in-depth technical documentation can be found in the github pages [here](https://sigran.github.io/OLAF/). 
+
+In this wiki we dive deeper into 
