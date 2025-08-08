@@ -60,27 +60,27 @@ pip install --user pipx
 Steps (6) and (7) are the same for MacOS and PC.
 
 ##### Install the project
-7. Open pycharm (must be version 2024.3.2 or later) and navigate to File --> Project from Version Control. OR if using pycharm for the first time, open the application and select "clone repository."
-8. Copy/paste the github link below for the URL and choose a directory where you would like to store the project. You can insstall git at this stage if you have not already.
+8. Open pycharm (must be version 2024.3.2 or later) and navigate to File --> Project from Version Control. OR if using pycharm for the first time, open the application and select "clone repository."
+9. Copy/paste the github link below for the URL and choose a directory where you would like to store the project. You can insstall git at this stage if you have not already.
 ```bash
 https://github.com/SiGran/OLAF.git
 ```
 <img width="752" alt="IScompinstall7" src="https://github.com/user-attachments/assets/6e0871a4-940f-4dc8-90c2-ab57e82b2ec7" />
 
 #### Activate the virtual environment
-9. Open a powershell terminal in pycharm and run the following to create the virtual environment:
+10. Open a powershell terminal in pycharm and run the following to create the virtual environment:
 ```bash
 uv venv
 ```
 <img width="1041" alt="IScompinstall8" src="https://github.com/user-attachments/assets/c122ca24-eb8d-4739-95fd-908f44ab0ee6" />
 
-10. Run the .venv\Scripts\activate command.
+11. Run the .venv\Scripts\activate command.
 
-11. Run "uv sync" in the terminal.
+12. Run "uv sync" in the terminal.
 ```bash
 uv sync
 ```
-12. Close and re-open pycharm.
+13. Close and re-open pycharm.
 
 #### Select the interpreter
 14. Select the interpreter at the bottom right hand corner of the application and nagivate to "add local interpreter."
