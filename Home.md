@@ -4,7 +4,7 @@ All other pages for this wiki can be found in the right toolbar, or by clicking 
 
 ### Installation
 Instructions for installing on Windows are [here](https://github.com/SiGran/OLAF/wiki/Installation_Windows)
-and installation for Mac and Linxu are [here](https://github.com/SiGran/OLAF/wiki/Installation_Windows).
+and installation for Mac and Linxu are [here](https://github.com/SiGran/OLAF/wiki/Installation_Mac).
 
 ### How to-use
 Information on functionality and how to use OLAF can be found on [this](https://github.com/SiGran/OLAF/wiki/How-To-Use) page.

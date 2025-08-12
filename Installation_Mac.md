@@ -18,7 +18,7 @@ To make installation as beginner-friendly as possible, we use pycharm to simplif
 more familiar with installing software packages and setting up your environment, you should be able to find the parts
 in these instructions to install it without pycharm.
 
-### Installation on windows
+### Installation on Mac
 Install uv with pipx:
 1. Open a *terminal/cli* program and verify that python is installed on your computer.
 NOTE: `python` is used here as the command to run python. If the following command gives an error, 
